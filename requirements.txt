@@ -1,0 +1,6 @@
+scikit-learn
+pandas
+matplotlib
+numpy
+PyPDF2
+python-docx
