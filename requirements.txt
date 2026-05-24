@@ -1,6 +1,17 @@
+fastapi
+uvicorn
+python-multipart
 scikit-learn
 pandas
 matplotlib
 numpy
 PyPDF2
 python-docx
+ollama
+transformers
+torch
+sentence-transformers
+psutil
+streamlit
+seaborn
+plotly
